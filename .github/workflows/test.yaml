@@ -1,9 +1,7 @@
 name: Pull Request
 on:
   pull_request:
-    branches:
-      - master
-      - v1
+  workflow_dispatch:
 
 env:
   COMPONENT_NAME: networkpolicy
